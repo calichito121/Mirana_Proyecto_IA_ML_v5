@@ -1,0 +1,12 @@
+# Dependencias (todas gratuitas y de código abierto). Versiones con las que se probó: ver README.
+streamlit>=1.42
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+joblib>=1.4
+matplotlib>=3.8
+Pillow>=10
+# Voz de miraIA (mensajes de audio y respuestas habladas)
+SpeechRecognition>=3.10
+edge-tts>=6.1
+gTTS>=2.5
